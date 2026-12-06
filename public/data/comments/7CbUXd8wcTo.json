@@ -3,6 +3,16 @@
   "disabled": false,
   "comments": [
     {
+      "id": "UgyP7pLHIF3E2Lkxd6F4AaABAg",
+      "author": "@ManicmAlice",
+      "authorImage": "https://yt3.ggpht.com/ytc/AIdro_ni7y2Zb9QVLLjuHjfTjn4Xtnw3l6gW9SDcJ0MscVH-Lg=s48-c-k-c0x00ffffff-no-rj",
+      "text": "The only thing Idaho lacks is being seaside. If we were coastal, we'd have every kind of terrain and weather in one state.",
+      "likeCount": 0,
+      "publishedAt": "2026-12-06T03:23:09Z",
+      "replyCount": 0,
+      "replies": []
+    },
+    {
       "id": "UgxM3Y5gRPujUNd8IdN4AaABAg",
       "author": "@kiereluurs1243",
       "authorImage": "https://yt3.ggpht.com/ytc/AIdro_kZU99B1zSYMw-tqIrcnxcG6LrquVZVOSDf0V9lsKc=s48-c-k-c0x00ffffff-no-rj",
@@ -56,7 +66,7 @@
       "author": "@WilliamJ-o1x",
       "authorImage": "https://yt3.ggpht.com/y9LGaDf74hZvsWzQIYANocgjvkVRZsqBmcBBpO2nLhdRBxAj97qVbATqTXn4SGMyyhm6a2zY=s48-c-k-c0x00ffffff-no-rj",
       "text": "My Great Great founded Cascade (Van Wyck) in 1888. First high altitude town in the entie area.",
-      "likeCount": 0,
+      "likeCount": 1,
       "publishedAt": "2026-11-28T22:22:58Z",
       "replyCount": 0,
       "replies": []
@@ -335,10 +345,19 @@
       "author": "@Ladyhawk_79jh",
       "authorImage": "https://yt3.ggpht.com/vW4C4PtbjrCCh-ckqDKCzguOKuFDl3FjAvaocqeV2rvWbpeBGoTxMwzHAPyybNRSlTWq4zCxMQ=s48-c-k-c0x00ffffff-no-rj",
       "text": "Between 3pm and 6pm on weekdays there are so many “almost nobody” cars on the 84 heading west out of Boise that the glow of taillights can be seen from space.",
-      "likeCount": 2,
+      "likeCount": 3,
       "publishedAt": "2026-10-24T19:29:59Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "Ugy_mDxZVXJtTPCRetp4AaABAg.AcMOchIAtPZAe3Nlsz13-9",
+          "author": "@ManicmAlice",
+          "authorImage": "https://yt3.ggpht.com/ytc/AIdro_ni7y2Zb9QVLLjuHjfTjn4Xtnw3l6gW9SDcJ0MscVH-Lg=s48-c-k-c0x00ffffff-no-rj",
+          "text": "@Ladyhawk_79jh FACTS. Swap the times to 6am-8am and make it eastbound on I-84, same thing. My dad made that commute for decades. Through the worse times, eastbound in the AM and westbound PM.",
+          "likeCount": 0,
+          "publishedAt": "2026-12-06T03:19:43Z"
+        }
+      ]
     },
     {
       "id": "UgyUeWqLDMdflglVqYN4AaABAg",
@@ -1045,25 +1064,6 @@
       "publishedAt": "2026-09-28T01:05:26Z",
       "replyCount": 0,
       "replies": []
-    },
-    {
-      "id": "UgzaMRccaQgarHpOz3B4AaABAg",
-      "author": "@hiattech",
-      "authorImage": "https://yt3.ggpht.com/ytc/AIdro_nCDq9vDfCtLr2R_46SM_fDZ5yw6yoLg4g5tg6eDcQkwus=s48-c-k-c0x00ffffff-no-rj",
-      "text": "Not sure how barley was missed. Idaho produces more barley than potatoes",
-      "likeCount": 0,
-      "publishedAt": "2026-09-28T00:26:29Z",
-      "replyCount": 1,
-      "replies": [
-        {
-          "id": "UgzaMRccaQgarHpOz3B4AaABAg.AbHP5jKR8hQAbHR-wPDLaa",
-          "author": "@michaelashley2855",
-          "authorImage": "https://yt3.ggpht.com/ytc/AIdro_k51jGeT4XFEd_WE1UjxY_EbkFd97PR1CMXgfGS5So=s48-c-k-c0x00ffffff-no-rj",
-          "text": "People don’t go to the store and buy barley",
-          "likeCount": 0,
-          "publishedAt": "2026-09-28T00:43:10Z"
-        }
-      ]
     }
   ]
 }
