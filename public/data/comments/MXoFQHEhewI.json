@@ -3,14 +3,33 @@
   "disabled": false,
   "comments": [
     {
+      "id": "Ugz_Lnd2b_kJsfkzWcV4AaABAg",
+      "author": "@AlejandroQuiroga-z3e",
+      "authorImage": "https://yt3.ggpht.com/ytc/AIdro_nzf_38osY0eh7aPQbfKu6wRof-DTAs7pSaNm9ZMqGPUJFfWyS5SFzzSHFBOz2qGsV8gw=s48-c-k-c0x00ffffff-no-rj",
+      "text": "Es mentira",
+      "likeCount": 0,
+      "publishedAt": "2026-12-07T19:13:47Z",
+      "replyCount": 0,
+      "replies": []
+    },
+    {
       "id": "UgyOIXrG8p74_5JOpiB4AaABAg",
       "author": "@chiquimorales3858",
       "authorImage": "https://yt3.ggpht.com/ytc/AIdro_m7zSOeljsU8GYICdCtDU6uzrTYhFgVUulxkeYB4Xg=s48-c-k-c0x00ffffff-no-rj",
       "text": "Radiotelescopio que por el gobierno cuidar se deterioró",
       "likeCount": 0,
       "publishedAt": "2026-12-06T18:26:26Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "UgyOIXrG8p74_5JOpiB4AaABAg.Ae5-Xu3leQLAe6fXaHh2C4",
+          "author": "@planetaldescubierto",
+          "authorImage": "https://yt3.ggpht.com/8Zq3zaxCSeMmYUn_2V-nnNT8dQJlWOSTuFaFEDG9N5K-k-xFU7xi7HP25QXJh3Jr6D6ef7gcu3o=s48-c-k-c0x00ffffff-no-rj",
+          "text": "Es una pena ver cómo infraestructuras tan importantes pueden deteriorarse con el tiempo si no se les da el mantenimiento adecuado.",
+          "likeCount": 0,
+          "publishedAt": "2026-12-07T10:01:22Z"
+        }
+      ]
     },
     {
       "id": "UgwG0QQjX95oPJwfUW94AaABAg",
@@ -19,8 +38,17 @@
       "text": "PR NO TIENE DESIERTO",
       "likeCount": 0,
       "publishedAt": "2026-12-06T13:03:56Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "UgwG0QQjX95oPJwfUW94AaABAg.Ae4QcmZkNcwAe7Kolr9oNT",
+          "author": "@planetaldescubierto",
+          "authorImage": "https://yt3.ggpht.com/8Zq3zaxCSeMmYUn_2V-nnNT8dQJlWOSTuFaFEDG9N5K-k-xFU7xi7HP25QXJh3Jr6D6ef7gcu3o=s48-c-k-c0x00ffffff-no-rj",
+          "text": "¡Es un excelente punto! En el video, nos referimos a la diversidad de microclimas que, aunque no un desierto árido, incluyen zonas con características semiáridas muy marcadas que contrastan con el resto de la isla.",
+          "likeCount": 0,
+          "publishedAt": "2026-12-07T16:10:51Z"
+        }
+      ]
     },
     {
       "id": "UgwOacDNB9ua43uAdB14AaABAg",
@@ -1174,7 +1202,7 @@
       "author": "@Banderwood1",
       "authorImage": "https://yt3.ggpht.com/K02PKrKjt0lbd-WtQYO7p9VRM2PaE5kOGGAP420_ZctuNv9eCMLze4jv2zjCxRORgLOVA02eSA=s48-c-k-c0x00ffffff-no-rj",
       "text": "Los que no saben los puertorriqueños fueron los que defendieron a corea del sur en la segunda guerra mundial un batallón de boricuas",
-      "likeCount": 5,
+      "likeCount": 6,
       "publishedAt": "2026-11-22T12:53:53Z",
       "replyCount": 3,
       "replies": [
@@ -2074,25 +2102,6 @@
       "publishedAt": "2026-11-20T16:21:11Z",
       "replyCount": 0,
       "replies": []
-    },
-    {
-      "id": "UgxNRqQdvPGMKeVN7WR4AaABAg",
-      "author": "@marcosarroyo8963",
-      "authorImage": "https://yt3.ggpht.com/ytc/AIdro_n-YdBXwWlE8kqLwacQ6WuIyBVNjyi2XERhpeVJYPc=s48-c-k-c0x00ffffff-no-rj",
-      "text": "Dios bendiga a Puerto Rico y a Israel y el mundo .",
-      "likeCount": 9,
-      "publishedAt": "2026-11-20T14:17:56Z",
-      "replyCount": 1,
-      "replies": [
-        {
-          "id": "UgxNRqQdvPGMKeVN7WR4AaABAg.AdRMNlRYvufAdRqS7phdz9",
-          "author": "@planetaldescubierto",
-          "authorImage": "https://yt3.ggpht.com/8Zq3zaxCSeMmYUn_2V-nnNT8dQJlWOSTuFaFEDG9N5K-k-xFU7xi7HP25QXJh3Jr6D6ef7gcu3o=s48-c-k-c0x00ffffff-no-rj",
-          "text": "¡Amén a eso! Gracias por tu comentario tan positivo y lleno de buenas vibras.",
-          "likeCount": 0,
-          "publishedAt": "2026-11-20T18:49:24Z"
-        }
-      ]
     }
   ]
 }
