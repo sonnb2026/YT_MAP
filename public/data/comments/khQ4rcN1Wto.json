@@ -9,8 +9,17 @@
       "text": "Argentina te amo para siempre",
       "likeCount": 0,
       "publishedAt": "2026-12-08T03:34:57Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "UgzkdrjYEhYCygkXs-F4AaABAg.Ae8Z6Aub_m_Ae9GqSWPozL",
+          "author": "@planetaldescubierto",
+          "authorImage": "https://yt3.ggpht.com/8Zq3zaxCSeMmYUn_2V-nnNT8dQJlWOSTuFaFEDG9N5K-k-xFU7xi7HP25QXJh3Jr6D6ef7gcu3o=s48-c-k-c0x00ffffff-no-rj",
+          "text": "¡Qué bueno que te haya gustado el video! Argentina es un país increíble.",
+          "likeCount": 0,
+          "publishedAt": "2026-12-08T10:14:37Z"
+        }
+      ]
     },
     {
       "id": "UgzP4CC2WqJTWPoEL7B4AaABAg",
