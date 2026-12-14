@@ -1,9 +1,9 @@
 {
   "list": "EN",
-  "lastUpdated": "2026-12-13T09:59:06.518Z",
+  "lastUpdated": "2026-12-14T10:36:06.725Z",
   "channelCount": 32,
-  "videoCount": 2777,
-  "quotaUnitsUsed": 2422,
+  "videoCount": 2779,
+  "quotaUnitsUsed": 2308,
   "apiKeysConfigured": 2,
   "vph": {
     "minIntervalHours": 6,
@@ -20,6 +20,10 @@
     {
       "channel": "https://www.youtube.com/@Curiousmindofficial-yt/videos",
       "error": "Channel not found for \"https://www.youtube.com/@Curiousmindofficial-yt/videos\""
+    },
+    {
+      "channel": "https://www.youtube.com/@GeoSphereTV0",
+      "error": "Channel not found for \"https://www.youtube.com/@GeoSphereTV0\""
     },
     {
       "channel": "https://www.youtube.com/@GeograhpyMadeEasy",

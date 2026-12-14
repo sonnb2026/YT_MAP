@@ -43,16 +43,6 @@
       "replies": []
     },
     {
-      "id": "Ugw0nbls5ZcYNYRZI4x4AaABAg",
-      "author": "@CanAm-p9b",
-      "authorImage": "https://yt3.ggpht.com/G9coTzgJd8HTXRJCBdrHG1PrnamI-lWwFkR1wn46Jt5E9C1SsOf_KtK5VedEHw4uTM1a55zK=s48-c-k-c0x00ffffff-no-rj",
-      "text": "This is pretty dumb lol",
-      "likeCount": 0,
-      "publishedAt": "2026-12-07T20:32:31Z",
-      "replyCount": 0,
-      "replies": []
-    },
-    {
       "id": "UgxETpcKyxs6Wi91aEJ4AaABAg",
       "author": "@Maddy_23",
       "authorImage": "https://yt3.ggpht.com/0ni9VSmYhmMqwYECkU8J_keRRGPvMcnAO5vBRbhnCeOFg6IjYskkxEAAWG2r0JEgvHDocCtpiw=s48-c-k-c0x00ffffff-no-rj",
@@ -1061,7 +1051,7 @@
       "author": "@DomingoDeSantaClara",
       "authorImage": "https://yt3.ggpht.com/ytc/AIdro_kP55R1OgERCiKqUYym5X4a_-WNZEY_FYUqdDjAMUM=s48-c-k-c0x00ffffff-no-rj",
       "text": "As a Kiwi, our country often gets left off maps, on your map we've made it twice!!",
-      "likeCount": 29,
+      "likeCount": 30,
       "publishedAt": "2026-12-02T19:59:24Z",
       "replyCount": 5,
       "replies": [
@@ -1352,6 +1342,25 @@
       "publishedAt": "2026-12-01T23:53:37Z",
       "replyCount": 0,
       "replies": []
+    },
+    {
+      "id": "UgxtUEmyeZ0laMdq-0Z4AaABAg",
+      "author": "@DrifterMando",
+      "authorImage": "https://yt3.ggpht.com/BeBgLI739NNgiD0cKiCZ6AwX9OkicbW772nsth4S2nSFy-9FIR8SY2YwbjqnquBb94sGSqBzWQ=s48-c-k-c0x00ffffff-no-rj",
+      "text": "Did you account for the fact that artificial drainage has removed some of what would be endemic diseases in European countries? For example, malaria was a problem in the UK into the 20th century.",
+      "likeCount": 1,
+      "publishedAt": "2026-12-01T23:52:30Z",
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "UgxtUEmyeZ0laMdq-0Z4AaABAg.Adthsi-0jEQAducxROeNGc",
+          "author": "@ChrisRowsanExplains",
+          "authorImage": "https://yt3.ggpht.com/aisAE9J8ILGhr-56nvgZ9VqGT6KzrAAVHYnpGNvn336P0V21meTwg1m2r_DtBugltofaq6TA=s48-c-k-c0x00ffffff-no-rj",
+          "text": "Good point. That's why I used disease maps from before the big drainage and eradication campaigns, plus a measure of how well the local mosquitoes can spread malaria in that climate. Old malaria zones count against countries like Italy and the Netherlands, and the UK's fen malaria shows up too. It was just milder and more patchy than in southern Europe",
+          "likeCount": 0,
+          "publishedAt": "2026-12-02T08:28:42Z"
+        }
+      ]
     }
   ]
 }
