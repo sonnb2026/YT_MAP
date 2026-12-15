@@ -3,14 +3,43 @@
   "disabled": false,
   "comments": [
     {
+      "id": "UgxKeyBRV_uegImjtZd4AaABAg",
+      "author": "@juancarlosfuentes269",
+      "authorImage": "https://yt3.ggpht.com/ytc/AIdro_mNkZ5kGN512Mjo9ektOZO9f2CcblFB_eUlNoRnVdY=s48-c-k-c0x00ffffff-no-rj",
+      "text": "Un desierto que es una zona pesquera incríble... En fin...",
+      "likeCount": 0,
+      "publishedAt": "2026-12-14T22:37:03Z",
+      "replyCount": 0,
+      "replies": []
+    },
+    {
+      "id": "UgwThlqQp9gFxATOreV4AaABAg",
+      "author": "@antoniot6676",
+      "authorImage": "https://yt3.ggpht.com/ytc/AIdro_lHy9CRaSqRPYbCAKUQsHxV5EO_Lm3vFQTq4dl8HTU=s48-c-k-c0x00ffffff-no-rj",
+      "text": "Mar de los Sargazos.",
+      "likeCount": 0,
+      "publishedAt": "2026-12-14T14:50:35Z",
+      "replyCount": 0,
+      "replies": []
+    },
+    {
       "id": "UgywgjZqCom3ZGkUE0N4AaABAg",
       "author": "@alexmercer2176",
       "authorImage": "https://yt3.ggpht.com/CUVmdKmjJK2Bu-fOayZv4eKesJexDde-7wdAEikujnrL6xKUkPZwzcgLzkwa2lfxE9Wfbguzw_Y=s48-c-k-c0x00ffffff-no-rj",
       "text": "Super interesante",
       "likeCount": 0,
       "publishedAt": "2026-12-14T03:15:16Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "UgywgjZqCom3ZGkUE0N4AaABAg.AeNycJuKQj6AeP_JTcIle6",
+          "author": "@GeografiaconGeoff",
+          "authorImage": "https://yt3.ggpht.com/1utX3G7qExe5GqHHAfm67Gn_pwTBu99r_qM48z52kbZKLScEpHXwwIzHyrxGNFbdVD8xpLRw=s48-c-k-c0x00ffffff-no-rj",
+          "text": "Muchas gracias!!",
+          "likeCount": 1,
+          "publishedAt": "2026-12-14T18:12:35Z"
+        }
+      ]
     },
     {
       "id": "UgxneDQeNzGdB4rrOhB4AaABAg",
@@ -19,8 +48,17 @@
       "text": "No recuerdo haber escuchado nombrar este mar. ¡Gracias por la educación!",
       "likeCount": 2,
       "publishedAt": "2026-12-13T18:10:38Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "UgxneDQeNzGdB4rrOhB4AaABAg.AeN-IMYBYF3AeP_PzxXHOX",
+          "author": "@GeografiaconGeoff",
+          "authorImage": "https://yt3.ggpht.com/1utX3G7qExe5GqHHAfm67Gn_pwTBu99r_qM48z52kbZKLScEpHXwwIzHyrxGNFbdVD8xpLRw=s48-c-k-c0x00ffffff-no-rj",
+          "text": "Gracias a ti por verlo!!",
+          "likeCount": 0,
+          "publishedAt": "2026-12-14T18:13:29Z"
+        }
+      ]
     },
     {
       "id": "Ugw_DojKo8Po3a4LMVB4AaABAg",
@@ -39,8 +77,17 @@
       "text": "excelente video. Has un video sobre como los cables de internet cruzan las dorsales oceanicas sin derretirse.",
       "likeCount": 2,
       "publishedAt": "2026-12-13T00:33:45Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "Ugzz0vrpN3ogRxQsFZ54AaABAg.AeL6LQEb7WJAeP_NFIK4x_",
+          "author": "@GeografiaconGeoff",
+          "authorImage": "https://yt3.ggpht.com/1utX3G7qExe5GqHHAfm67Gn_pwTBu99r_qM48z52kbZKLScEpHXwwIzHyrxGNFbdVD8xpLRw=s48-c-k-c0x00ffffff-no-rj",
+          "text": "Gracias por verlo!!",
+          "likeCount": 0,
+          "publishedAt": "2026-12-14T18:13:06Z"
+        }
+      ]
     },
     {
       "id": "UgwBVONrP1yAK0tUkxl4AaABAg",
@@ -108,8 +155,17 @@
       "text": "Mi canal favorito ha subido un vídeo!!! Gracias Geoff por informarnos en español",
       "likeCount": 4,
       "publishedAt": "2026-12-12T16:35:51Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "Ugzxm9SrPT8ZFltzO_R4AaABAg.AeKFeFghzNLAeP__cbKUf9",
+          "author": "@GeografiaconGeoff",
+          "authorImage": "https://yt3.ggpht.com/1utX3G7qExe5GqHHAfm67Gn_pwTBu99r_qM48z52kbZKLScEpHXwwIzHyrxGNFbdVD8xpLRw=s48-c-k-c0x00ffffff-no-rj",
+          "text": "Gracias a ti por verlo!!",
+          "likeCount": 0,
+          "publishedAt": "2026-12-14T18:14:56Z"
+        }
+      ]
     }
   ]
 }
