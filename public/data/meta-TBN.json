@@ -1,9 +1,9 @@
 {
   "list": "TBN",
-  "lastUpdated": "2026-12-17T03:05:26.500Z",
+  "lastUpdated": "2026-12-18T02:00:54.317Z",
   "channelCount": 35,
-  "videoCount": 2797,
-  "quotaUnitsUsed": 894,
+  "videoCount": 2798,
+  "quotaUnitsUsed": 1056,
   "apiKeysConfigured": 2,
   "vph": {
     "minIntervalHours": 6,
@@ -20,6 +20,10 @@
     {
       "channel": "https://www.youtube.com/watch?v=cmPMtpISL1U",
       "error": "Channel not found for \"https://www.youtube.com/watch?v=cmPMtpISL1U\""
+    },
+    {
+      "videoId": "1Ol7IYSH-7M",
+      "error": "commentThreads failed: processingFailure"
     }
   ],
   "replyErrors": []

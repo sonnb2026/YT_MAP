@@ -1,9 +1,9 @@
 {
   "list": "EN",
-  "lastUpdated": "2026-12-17T03:07:21.410Z",
+  "lastUpdated": "2026-12-18T02:03:55.655Z",
   "channelCount": 32,
-  "videoCount": 2788,
-  "quotaUnitsUsed": 1689,
+  "videoCount": 2791,
+  "quotaUnitsUsed": 2040,
   "apiKeysConfigured": 2,
   "vph": {
     "minIntervalHours": 6,
@@ -18,6 +18,10 @@
   "allKeysExhausted": false,
   "errors": [
     {
+      "videoId": "E-QYCn_USXE",
+      "error": "commentThreads failed: processingFailure"
+    },
+    {
       "channel": "https://www.youtube.com/@Curiousmindofficial-yt/videos",
       "error": "Channel not found for \"https://www.youtube.com/@Curiousmindofficial-yt/videos\""
     },
@@ -28,6 +32,10 @@
     {
       "channel": "https://www.youtube.com/@GeograhpyMadeEasy",
       "error": "Channel not found for \"https://www.youtube.com/@GeograhpyMadeEasy\""
+    },
+    {
+      "videoId": "3_V6HJNDjDs",
+      "error": "commentThreads failed: processingFailure"
     }
   ],
   "replyErrors": []
