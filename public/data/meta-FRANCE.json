@@ -1,9 +1,9 @@
 {
   "list": "FRANCE",
-  "lastUpdated": "2026-12-21T01:52:14.152Z",
+  "lastUpdated": "2026-12-22T03:42:43.420Z",
   "channelCount": 1,
   "videoCount": 71,
-  "quotaUnitsUsed": 22,
+  "quotaUnitsUsed": 49,
   "apiKeysConfigured": 2,
   "vph": {
     "minIntervalHours": 6,
@@ -16,6 +16,11 @@
   "minDurationSeconds": 300,
   "liveCount": 0,
   "allKeysExhausted": false,
-  "errors": [],
+  "errors": [
+    {
+      "videoId": "tUQm7RgzVsE",
+      "error": "commentThreads failed: processingFailure"
+    }
+  ],
   "replyErrors": []
 }
