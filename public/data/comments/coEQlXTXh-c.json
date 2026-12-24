@@ -3,6 +3,26 @@
   "disabled": false,
   "comments": [
     {
+      "id": "UgyL9XMYXoJ-n4EwH7B4AaABAg",
+      "author": "@bswihart1",
+      "authorImage": "https://yt3.ggpht.com/ytc/AIdro_kCnOQKSheS1AKeDSi3FIRqUvoo9sDB3OTu-ySu6gzI3A=s48-c-k-c0x00ffffff-no-rj",
+      "text": "I'm not sure I'd wait for the government to save me",
+      "likeCount": 0,
+      "publishedAt": "2026-12-23T15:53:01Z",
+      "replyCount": 0,
+      "replies": []
+    },
+    {
+      "id": "UgzZaRWSf1rGN6DZ_c14AaABAg",
+      "author": "@bswihart1",
+      "authorImage": "https://yt3.ggpht.com/ytc/AIdro_kCnOQKSheS1AKeDSi3FIRqUvoo9sDB3OTu-ySu6gzI3A=s48-c-k-c0x00ffffff-no-rj",
+      "text": "I'm sure this is all Trump's fault",
+      "likeCount": 0,
+      "publishedAt": "2026-12-23T15:46:05Z",
+      "replyCount": 0,
+      "replies": []
+    },
+    {
       "id": "Ugy0izwu46V6BTZ1jip4AaABAg",
       "author": "@TheHurricaneFile",
       "authorImage": "https://yt3.ggpht.com/vkTOWP7lECPZ3Pw8KvDJztP-4ZcUi6dwLVkD6eQ37rZ3WakZzLV15KIMNgZ5jO3QMm4zta2u=s48-c-k-c0x00ffffff-no-rj",
@@ -64,7 +84,7 @@
     },
     {
       "id": "UgwPNpMp4_GiNdiS3TN4AaABAg",
-      "author": "@RopleCenter",
+      "author": "@RopleIntelligence",
       "authorImage": "https://yt3.ggpht.com/LGA8kiNSfgbF0U5uOjqLJTlVAlMhjuGPQN14jXQ0d70Wq9y00jnpZzu31KU0h5s29t6n4l3JzOs=s48-c-k-c0x00ffffff-no-rj",
       "text": "The most terrifying part of any catastrophic logistics failure isn't the physical blockage....it's the complete evaporation of data integrity when central cloud infrastructure goes dark. If a terminal operating system or port management node relies strictly on cloud uptime without an offline-first SQLite WAL sync, a 4-hour connectivity drop wipes out yard inventory visibility and manifest tracking entirely. True resilience isn't about backup generators; it's about immutable, edge-computed ledger continuity that survives when the network severs.",
       "likeCount": 0,
@@ -177,26 +197,6 @@
           "publishedAt": "2026-09-27T01:23:07Z"
         }
       ]
-    },
-    {
-      "id": "Ugy_lFWPBA_0zfoe-7l4AaABAg",
-      "author": "@patrickdavis2804",
-      "authorImage": "https://yt3.ggpht.com/ytc/AIdro_kPnWgPdaEneGRS_lHThnRi4WowEiydFJHvz_TIJ-uZt0uKxLt_qjIlJRs-UBamd5r2HA=s48-c-k-c0x00ffffff-no-rj",
-      "text": "I don't agree. The mayor and governor failed the state.",
-      "likeCount": 1,
-      "publishedAt": "2026-09-23T11:52:07Z",
-      "replyCount": 0,
-      "replies": []
-    },
-    {
-      "id": "Ugw0BiH8mlUK_QLExUR4AaABAg",
-      "author": "@DarkLord01273",
-      "authorImage": "https://yt3.ggpht.com/ij2DdhaVy2mqFh8sgDEsNex2nh8qrqQ9x3kv6J9kUYen43GMI8tR1Y4-gMV5C2Ci8fnOMGnk7Q=s48-c-k-c0x00ffffff-no-rj",
-      "text": "Katrina exposed the fact that the post-9/11 homeland-security architecture was still institutionally immature. DHS had been created, but the government had not yet fully figured out how to translate that new architecture into a practiced, unified catastrophic-response capability.",
-      "likeCount": 1,
-      "publishedAt": "2026-09-19T20:04:28Z",
-      "replyCount": 0,
-      "replies": []
     }
   ]
 }
