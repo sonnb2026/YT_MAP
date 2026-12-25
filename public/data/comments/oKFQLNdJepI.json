@@ -9,8 +9,17 @@
       "text": "Gloria a Dios ❤.",
       "likeCount": 0,
       "publishedAt": "2026-12-24T01:21:17Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "UgzSVmmwRuJY5Jcd3QR4AaABAg.AemWXHq7NmhAenLL1NNIWX",
+          "author": "@planetaldescubierto",
+          "authorImage": "https://yt3.ggpht.com/8Zq3zaxCSeMmYUn_2V-nnNT8dQJlWOSTuFaFEDG9N5K-k-xFU7xi7HP25QXJh3Jr6D6ef7gcu3o=s48-c-k-c0x00ffffff-no-rj",
+          "text": "¡Qué alegría compartir la belleza y los paisajes de esta tierra! ✨",
+          "likeCount": 0,
+          "publishedAt": "2026-12-24T09:02:44Z"
+        }
+      ]
     },
     {
       "id": "Ugxoj9y6ir-J2XEgKh14AaABAg",
@@ -169,25 +178,6 @@
           "text": "Colombia es única ✨🇨🇴",
           "likeCount": 0,
           "publishedAt": "2026-10-03T17:28:18Z"
-        }
-      ]
-    },
-    {
-      "id": "UgwOtfjatzD6H-5LUn94AaABAg",
-      "author": "@ferumca",
-      "authorImage": "https://yt3.ggpht.com/ytc/AIdro_ntvuogpQsztADr3e7um7kS0mIdPF5J6Ia9sqeG2J1QTvsV=s48-c-k-c0x00ffffff-no-rj",
-      "text": "Orgulloso de mi terruño...........",
-      "likeCount": 0,
-      "publishedAt": "2026-09-25T04:46:05Z",
-      "replyCount": 1,
-      "replies": [
-        {
-          "id": "UgwOtfjatzD6H-5LUn94AaABAg.AbA8QVPQc40AbAXzdP28wr",
-          "author": "@planetaldescubierto",
-          "authorImage": "https://yt3.ggpht.com/8Zq3zaxCSeMmYUn_2V-nnNT8dQJlWOSTuFaFEDG9N5K-k-xFU7xi7HP25QXJh3Jr6D6ef7gcu3o=s48-c-k-c0x00ffffff-no-rj",
-          "text": "¡Qué bueno que te sientas orgulloso de tu terruño! Colombia es un país con una geografía impresionante.",
-          "likeCount": 0,
-          "publishedAt": "2026-09-25T08:29:28Z"
         }
       ]
     }
