@@ -1,5 +1,35 @@
 {
   "videoId": "jGqXyyYMI0I",
   "disabled": false,
-  "comments": []
+  "comments": [
+    {
+      "id": "UgyPV3hs9ebauyI6ebJ4AaABAg",
+      "author": "@devonshireoldfart321",
+      "authorImage": "https://yt3.ggpht.com/ytc/AIdro_nkwyjNjXiTbomljA7uogixZrzODDBJARZoRWe5u8Oz1e7OolmJA7H9ZsVkbBDlarhMIg=s48-c-k-c0x00ffffff-no-rj",
+      "text": "My father invested quite a bit in the 1964 tunnel project, lost the lot.",
+      "likeCount": 2,
+      "publishedAt": "2026-12-25T11:10:57Z",
+      "replyCount": 0,
+      "replies": []
+    },
+    {
+      "id": "Ugx3tNQP11GfDP-eVNd4AaABAg",
+      "author": "@dylandog541",
+      "authorImage": "https://yt3.ggpht.com/ytc/AIdro_nPM3U8IaYRaycYuTia9LG3KggnQ57DUMenq33KdOw=s48-c-k-c0x00ffffff-no-rj",
+      "text": "125,000 year ago... it was warmer ...let that sink in.. where is Greta ?",
+      "likeCount": 2,
+      "publishedAt": "2026-12-25T08:27:06Z",
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "Ugx3tNQP11GfDP-eVNd4AaABAg.Aepr2u7loPBAeqCDYON5L0",
+          "author": "@charlesburgoyne-probyn6044",
+          "authorImage": "https://yt3.ggpht.com/ytc/AIdro_n3m7xeWn5ptA_zwpmU81y3O6-jbv8WvjnnpyQKbi9YeNOmEZNThwjQW3EwN3-DVI6pDA=s48-c-k-c0x00ffffff-no-rj",
+          "text": "Supporting 🇵🇸 and being sent ✈️ by 🇮🇱",
+          "likeCount": 0,
+          "publishedAt": "2026-12-25T11:40:48Z"
+        }
+      ]
+    }
+  ]
 }

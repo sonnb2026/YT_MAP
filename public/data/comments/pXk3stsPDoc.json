@@ -9,8 +9,17 @@
       "text": "thank you!",
       "likeCount": 0,
       "publishedAt": "2026-12-24T22:04:26Z",
-      "replyCount": 0,
-      "replies": []
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "Ugx513xnh9C8zRD_0ht4AaABAg.AeojnGdJT6QAeq6PuuWpAo",
+          "author": "@AsiaSignal",
+          "authorImage": "https://yt3.ggpht.com/RDPDviBEB_ke_E5den42d7WTlOKG6dVlGux3d7pY0bIm4fe9jv8T524KcTAXVEzU7zF2V4kZt9c=s48-c-k-c0x00ffffff-no-rj",
+          "text": "<3",
+          "likeCount": 1,
+          "publishedAt": "2026-12-25T10:50:03Z"
+        }
+      ]
     }
   ]
 }
