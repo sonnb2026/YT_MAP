@@ -1,5 +1,25 @@
 {
   "videoId": "uuDu3KLRP8g",
   "disabled": false,
-  "comments": []
+  "comments": [
+    {
+      "id": "UgyQH83WWVtxAj68QEZ4AaABAg",
+      "author": "@qwerty-j5n2e",
+      "authorImage": "https://yt3.ggpht.com/wS5lybUuZl8-QPH3rx9O20lYurG43DtuSvNamy4SMt9cnRypqOHbTLzAsJaTuJkZ4pLZ8tzFmg=s48-c-k-c0x00ffffff-no-rj",
+      "text": "Thanks for the tour of our wonderful world.",
+      "likeCount": 1,
+      "publishedAt": "2026-12-26T19:58:03Z",
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "UgyQH83WWVtxAj68QEZ4AaABAg.AetevL6gs9uAethgdtz4jQ",
+          "author": "@DiscoverGeography4K",
+          "authorImage": "https://yt3.ggpht.com/UO_i7XMYN6GAGzqI6RchG2IOWgCx94ADjXfes46sJFnZ58vzmUxbfEKLrJHhqHUpVDB2X4yoXQ=s48-c-k-c0x00ffffff-no-rj",
+          "text": "Thanks for watching!",
+          "likeCount": 0,
+          "publishedAt": "2026-12-26T20:22:15Z"
+        }
+      ]
+    }
+  ]
 }

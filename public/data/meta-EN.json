@@ -1,9 +1,9 @@
 {
   "list": "EN",
-  "lastUpdated": "2026-12-26T02:51:04.407Z",
+  "lastUpdated": "2026-12-27T02:22:21.872Z",
   "channelCount": 32,
-  "videoCount": 2817,
-  "quotaUnitsUsed": 2210,
+  "videoCount": 2824,
+  "quotaUnitsUsed": 2196,
   "apiKeysConfigured": 2,
   "vph": {
     "minIntervalHours": 6,
@@ -17,10 +17,6 @@
   "liveCount": 0,
   "allKeysExhausted": false,
   "errors": [
-    {
-      "channel": "https://www.youtube.com/@BecauseGeography",
-      "error": "Channel not found for \"https://www.youtube.com/@BecauseGeography\""
-    },
     {
       "channel": "https://www.youtube.com/@Curiousmindofficial-yt/videos",
       "error": "Channel not found for \"https://www.youtube.com/@Curiousmindofficial-yt/videos\""
