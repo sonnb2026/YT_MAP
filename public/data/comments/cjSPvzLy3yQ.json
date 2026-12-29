@@ -1,5 +1,25 @@
 {
   "videoId": "cjSPvzLy3yQ",
   "disabled": false,
-  "comments": []
+  "comments": [
+    {
+      "id": "UgzWvxl-cVNa__Mq5ex4AaABAg",
+      "author": "@Cesar8177",
+      "authorImage": "https://yt3.ggpht.com/ytc/AIdro_ktqy1O9ZMmtieFCVhktcadGmGeip91BZeI6raorAXQdqX547fkG-1ICr6To3C9zosJlQ=s48-c-k-c0x00ffffff-no-rj",
+      "text": "falso, la pobreza en Bolivia es de 44,7 % sesgun el Banco Mundial.",
+      "likeCount": 1,
+      "publishedAt": "2026-12-28T15:17:12Z",
+      "replyCount": 1,
+      "replies": [
+        {
+          "id": "UgzWvxl-cVNa__Mq5ex4AaABAg.AeyJN9SfUTCAeyTtOBsOR0",
+          "author": "@MapaYFortuna",
+          "authorImage": "https://yt3.ggpht.com/VRCYr8YEpJ7dSxstZX5qNJhXYoQL_NKL5WbnmRaQq_L-6on6Ybz7mapKByi2u8A8oOLlY-1J=s48-c-k-c0x00ffffff-no-rj",
+          "text": "César, tienes razón sobre el dato de 2025. El Banco Mundial reporta que la pobreza en Bolivia pasó del 38,1 % en 2024 al 44,7 % en 2025. Gracias por señalarlo.",
+          "likeCount": 0,
+          "publishedAt": "2026-12-28T16:49:07Z"
+        }
+      ]
+    }
+  ]
 }
