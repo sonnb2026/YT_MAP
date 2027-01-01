@@ -3,6 +3,16 @@
   "disabled": false,
   "comments": [
     {
+      "id": "UgyGCjOGlrs9j_Z7NZB4AaABAg",
+      "author": "@MacroSelfProductions",
+      "authorImage": "https://yt3.ggpht.com/4BbdNzd66TZdFA5dT0kwYsCyw_W8QnBorYHiG9D9zN5VzT6V1Za6O6dRtwP7y1PgnZaqCtb4XA=s48-c-k-c0x00ffffff-no-rj",
+      "text": "The cost curve is the quiet star here. A Waymo Jaguar costs around $150–200k, lidar has gone from over $75k in 2014 to a few hundred dollars, and the new vans come in at about $32k. Waymo is betting that hardware costs will fall to meet a proven system. Tesla is betting that software will rise to meet a cheap fleet already on the road. Two opposite routes to the same finish line. Which arrives first: cheap enough sensors, or good enough camera-only software?",
+      "likeCount": 0,
+      "publishedAt": "2026-12-31T08:34:11Z",
+      "replyCount": 0,
+      "replies": []
+    },
+    {
       "id": "UgxhtAZcwUzqsaWBPvN4AaABAg",
       "author": "@shuikuan",
       "authorImage": "https://yt3.ggpht.com/ytc/AIdro_mh6Z2SlY73mToGuuJerah6A6lqRGf7yRg1yIG6moo=s48-c-k-c0x00ffffff-no-rj",
@@ -1340,16 +1350,6 @@
           "publishedAt": "2026-11-09T00:25:08Z"
         }
       ]
-    },
-    {
-      "id": "Ugxs2yJFHSJcJ6ampwJ4AaABAg",
-      "author": "@patrickduffy8632",
-      "authorImage": "https://yt3.ggpht.com/ytc/AIdro_nDJ9tJ3yEuZtB3QTu9_FhiG6xtyZaapWVQmuWfBicp1nQ=s48-c-k-c0x00ffffff-no-rj",
-      "text": "7:32 I literally had to maneuver around a Waymo that was stuck at a street light that is covered up and does not work. People stuck behind it were honking, and it created a traffic jam behind me. It was there for at least 5 mins. No hazard lights.\nSomeone had to have taken over the controls.\nI will never trust fully automated cars",
-      "likeCount": 2,
-      "publishedAt": "2026-11-07T06:20:38Z",
-      "replyCount": 0,
-      "replies": []
     }
   ]
 }
